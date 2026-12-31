@@ -19,6 +19,12 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
+// Sweep the House: a curling game with sweeping, curl physics and an AI rival,
+// built for make.fun's "Make the best curling game" bounty.
+const GAME_TITLE = 'Sweep the House';
+const GAME_DESCRIPTION = 'Top-down curling: aim, throw, sweep to curl the stone, outscore the AI rival over four ends.';
+console.log(`${GAME_TITLE} — ${GAME_DESCRIPTION}`);
+
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
